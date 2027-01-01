@@ -84,6 +84,7 @@ Making a change to `_config.yml` (or any file in your repository) will force Git
 - [Jekyll](https://github.com/jekyll/jekyll)
 - [Bootstrap](https://github.com/mdo/bootstrap)
 - [FontAwesome](https://fortawesome.github.io/Font-Awesome/)
+- [SwipeClean: Photo Roll Cleaner](https://neocortexai.in/swipeclean) - iOS app landing page for an on-device Tinder-style camera roll cleaner.
 
 ## Awesome App Landing Pages
 
